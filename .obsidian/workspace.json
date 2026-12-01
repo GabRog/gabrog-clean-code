@@ -1,0 +1,323 @@
+{
+  "main": {
+    "id": "ef5d6a5b3ba1204c",
+    "type": "split",
+    "children": [
+      {
+        "id": "a365a721d385d5fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82ec4ed8e3f5c4e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          },
+          {
+            "id": "8e0ce2bfb9028d45",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Claude Skills.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Claude Skills"
+            }
+          },
+          {
+            "id": "c6f78fd6d48278bd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "QA Skills/bug-report.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "bug-report"
+            }
+          },
+          {
+            "id": "78d4b93188636316",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "QA Skills/playwright-e2e.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "playwright-e2e"
+            }
+          },
+          {
+            "id": "3c1b1dece35357ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tworzenie skilla.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tworzenie skilla"
+            }
+          },
+          {
+            "id": "c12aed5a09cf4f3f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Integracja.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Integracja"
+            }
+          },
+          {
+            "id": "88553a13c84fd3fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Przydatne zasoby.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Przydatne zasoby"
+            }
+          },
+          {
+            "id": "b7d8524d43a698db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Moje skille/playwright-best-practises/Use locators.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Use locators"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f4b3d62892fce17a",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf5fb400e56ca796",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "676743ba1e0ac0ab",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e2deb59425a253ec",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "bb63f5d6a12f8ffa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "f80ab3ff957ea15c",
+    "type": "split",
+    "children": [
+      {
+        "id": "0975749b45886b26",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b5e0cdc86958ae01",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Moje skille/playwright-best-practises/Use locators.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "56ba52931d5460fe",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Moje skille/playwright-best-practises/Use locators.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "2e25f12a1e6e8495",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c6a55284ebb12a6a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a00a432b3a7f9e36",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Moje skille/playwright-best-practises/Use locators.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b7d8524d43a698db",
+  "lastOpenFiles": [
+    "Moje skille/Page Object Model.md",
+    "Moje skille/playwright-best-practises/Use locators.md",
+    "QA Skills/log-analyzer.md",
+    "QA Skills/playwright-e2e.md",
+    "Moje skille/playwright-best-practises/Worker index and parallel index.md",
+    "Moje skille/playwright-best-practises/Assertions.md",
+    "Moje skille/clean-code.md",
+    "Moje skille/clean-code-playwright.md",
+    "Moje skille/clean-code-typescript.md",
+    "Moje skille/typescript-rules/TODO Objects and Data Structures.md",
+    "Moje skille/playwright-best-practises",
+    "Moje skille/typescript-rules/Blank Lines.md",
+    "Moje skille/typescript-rules/Comments.md",
+    "Moje skille/typescript-rules/Conditional logic.md",
+    "Moje skille/typescript-rules/Async Functions.md",
+    "Moje skille/typescript-rules/Type Safety.md",
+    "Moje skille/typescript-rules/Function Design.md",
+    "Moje skille/typescript-rules",
+    "().md",
+    "Moje skille",
+    "Przydatne zasoby.md",
+    "Integracja.md",
+    "Tworzenie skilla.md",
+    "QA Skills/test-data-generator.md",
+    "Aktualizacja skills.md",
+    "QA Skills/bug-report.md",
+    "Claude Skills.md",
+    "QA Skills",
+    "Welcome.md"
+  ]
+}
