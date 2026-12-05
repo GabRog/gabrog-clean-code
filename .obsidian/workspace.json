@@ -50,20 +50,6 @@
             }
           },
           {
-            "id": "78d4b93188636316",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "QA Skills/playwright-e2e.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "playwright-e2e"
-            }
-          },
-          {
             "id": "3c1b1dece35357ab",
             "type": "leaf",
             "state": {
@@ -90,23 +76,9 @@
               "icon": "lucide-file",
               "title": "Integracja"
             }
-          },
-          {
-            "id": "88553a13c84fd3fe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Przydatne zasoby.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Przydatne zasoby"
-            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -140,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "comments",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -274,37 +246,42 @@
       "bases:Create new base": false
     }
   },
-  "active": "88553a13c84fd3fe",
+  "active": "3c1b1dece35357ab",
   "lastOpenFiles": [
-    "Moje skille/playwright-best-practises/review.md",
-    "Moje skille/playwright-best-practises/test-data-isolation-between-parallel-workers.md",
-    "Moje skille/playwright-best-practises/Worker index and parallel index.md",
-    "Moje skille/playwright-best-practises/locators-and-assertions.md",
-    "Moje skille/playwright-best-practises/Use locators.md",
-    "Moje skille/Page Object Model.md",
-    "QA Skills/log-analyzer.md",
-    "QA Skills/playwright-e2e.md",
-    "Moje skille/playwright-best-practises/Assertions.md",
     "Moje skille/clean-code.md",
+    "skills/typescript-rules/Function Design.md",
+    "skills/typescript-rules/Conditional logic.md",
+    "skills/typescript-rules/Comments.md",
+    "skills/typescript-rules/Blank Lines.md",
+    "skills/typescript-rules/Async Functions.md",
+    "skills/playwright-best-practises/test-data-isolation-between-parallel-workers.md",
+    "skills/playwright-best-practises/locators-and-assertions.md",
+    "skills/typescript-rules",
+    "skills/playwright-best-practises",
+    "skills/clean-code.md",
+    "skills/clean-code-typescript.md",
+    "skills/TODOs for Playwright Clean Code rules.md",
+    "skills/clean-code-playwright.md",
+    "skills/Page Object Model.md",
+    "skills",
+    "Moje skille/clean-code-review.md",
     "Moje skille/clean-code-playwright.md",
     "Moje skille/clean-code-typescript.md",
-    "Moje skille/typescript-rules/TODO Objects and Data Structures.md",
-    "Moje skille/playwright-best-practises",
-    "Moje skille/typescript-rules/Blank Lines.md",
-    "Moje skille/typescript-rules/Comments.md",
-    "Moje skille/typescript-rules/Conditional logic.md",
-    "Moje skille/typescript-rules/Async Functions.md",
-    "Moje skille/typescript-rules/Type Safety.md",
+    "Moje skille/typescript-review.md",
+    "Moje skille/Page Object Model.md",
+    "Moje skille/TODOs for Playwright Clean Code rules.md",
     "Moje skille/typescript-rules/Function Design.md",
+    "Moje skille/typescript-rules/review.md",
+    "Moje skille/typescript-rules/TODO Objects and Data Structures.md",
+    "Moje skille/typescript-rules/Type Safety.md",
+    "eslint.config.md",
+    "eslint.config.ts",
+    "tslint.json",
+    "Moje skille/typescript-rules/Conditional logic.md",
+    "Moje skille/typescript-rules/Comments.md",
+    "Moje skille/playwright-best-practises",
     "Moje skille/typescript-rules",
-    "().md",
     "Moje skille",
-    "Przydatne zasoby.md",
-    "Integracja.md",
-    "Tworzenie skilla.md",
-    "QA Skills/test-data-generator.md",
-    "Aktualizacja skills.md",
-    "QA Skills/bug-report.md",
     "QA Skills"
   ]
 }

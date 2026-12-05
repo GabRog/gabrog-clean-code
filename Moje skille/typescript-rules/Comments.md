@@ -1,4 +1,0 @@
-- use self-explanatory code, not the comments
-- code so should be human-readable, that comments aren't needed
-- never use comments for visual separation of logical code blocks - extract code blocks into functions instead
-- only valid reason for comment: referencing a bug or issue
